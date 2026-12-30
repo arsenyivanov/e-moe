@@ -14,18 +14,21 @@
 [![HF Papers](https://img.shields.io/badge/🤗_Hugging_Face-Paper-yellow?style=flat)](https://huggingface.co/papers/2609.37533)
 [![Website](https://img.shields.io/badge/Project-Website-1F4E8C?style=flat&logo=googlechrome&logoColor=white)](https://arsenyivanov.github.io/e-moe/)
 
+<p align="center">
+  <img src="assets/method.png" width="87%">
+</p>
+
 </div>
 
 ## News
+- **[2026-12]** Happy to share that our work was accepted to the [ICLR 2026 Main Track Conference](https://iclr.cc/)!
 - **[2026-10]** Vote for our paper at [HF Papers](https://huggingface.co/papers/2609.37533)!
 - **[2026-09]** Our paper is accepted as a poster at the [NeurIPS 2026 DiffuLM workshop](https://7amin.github.io/diffulm-neurips2026/)!
 - **[2026-09]** Paper released on arXiv.
 
 ## Official Code Repository
 
-<p align="center">
-  <img src="assets/method.png" width="87%">
-</p>
+
 
 **Overview of E-MoE.** A factorized denoiser (MDLM) samples tokens independently and puts mass on spurious pairs such as *new diego*. E-MoE uses MoE routing decisions as a discrete latent **z**: each expert is factorized, but the mixture over routes recovers the joint distribution.
 
